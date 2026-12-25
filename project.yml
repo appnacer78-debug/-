@@ -1,0 +1,38 @@
+name: SundaySMP
+options:
+  bundleIdPrefix: com.sundaysmp
+  deploymentTarget:
+    iOS: "26.0"
+targets:
+  SundaySMP:
+    type: application
+    platform: iOS
+    sources: [App]
+    info:
+      path: Info.plist
+      properties:
+        NSAlarmKitUsageDescription: "ใช้เตือนกิจกรรมตามเวลาในตารางของคุณ"
+        CFBundleDisplayName: "ตารางเวลา The Sunday SMP"
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sundaysmp.schedule
+        PRODUCT_NAME: SundaySMP
+        INFOPLIST_KEY_CFBundleDisplayName: "ตารางเวลา The Sunday SMP"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "2"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
